@@ -1,0 +1,6 @@
+streamlit
+openai
+ebooklib
+markdown
+beautifulsoup4
+chardet
